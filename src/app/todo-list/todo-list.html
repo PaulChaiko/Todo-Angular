@@ -1,0 +1,7 @@
+<div class="list">
+  @for (item of items; track item.id) {
+    <app-todo-item [item]="item"></app-todo-item>
+  } @empty {
+    <p>Список задач пуст.</p>
+  }
+</div>

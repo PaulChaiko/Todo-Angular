@@ -1,0 +1,5 @@
+<div class="item">
+  <input type="checkbox" [checked]="item.done" (change)="onToggleDone()">
+  <span [class.completed]="item.done">{{ item.description }}</span>
+  <button (click)="onDelete()">Удалить</button>
+</div>

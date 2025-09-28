@@ -1,0 +1,9 @@
+<div class="form">
+  <input
+    type="text"
+    placeholder="Добавить новую задачу..."
+    [(ngModel)]="description"
+    (keyup.enter)="addItem()"
+  >
+  <button (click)="addItem()">Добавить</button>
+</div>
